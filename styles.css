@@ -1,0 +1,17 @@
+:root{color-scheme:light;--ink:#1d1a16;--paper:#fbf9f3;--bg:#f5f1e8;--muted:#5f574c;--line:#ddd5c4;--accent:#7d2a1f;
+  font-family:"Iowan Old Style","Baskerville","Palatino Linotype",Georgia,serif;color:var(--ink);background:var(--bg)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;line-height:1.6}
+a{color:var(--accent);text-underline-offset:.2em}
+.shell{width:min(760px,100% - 2.5rem);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:1.4rem;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
+nav a{margin-left:1.1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.92rem;color:var(--muted)}
+main{padding-block:3rem 4rem}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.05;margin:0 0 1rem;font-weight:600}
+h2{font-size:1.35rem;margin:2.2rem 0 .5rem;font-weight:600}
+p,li{max-width:68ch}
+.lede{font-size:1.2rem;color:var(--muted)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.4rem;margin-top:1.6rem}
+.small{font-family:system-ui,-apple-system,sans-serif;font-size:.85rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:1.4rem 2.4rem}
